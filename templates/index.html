@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ashwini A, MCA student and aspiring software developer. Explore my projects, education, internship, skills and certifications." />
+  <title>Ashwini A | MCA Student &amp; Aspiring Software Developer</title>
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='images/favicon.svg') }}" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Navigation (desktop matches reference: brand, 4 links, View projects button) -->
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="nav__brand" href="#top" aria-label="Ashwini A — home">
+        <span class="nav__mark" aria-hidden="true"><span></span></span>
+        <span class="nav__brand-text">ASHWINI</span>
+      </a>
+
+      <ul class="nav__links">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a class="btn nav__cta" href="#projects">View projects <span aria-hidden="true">↗</span></a>
+
+      <button class="nav__menu-btn" type="button" id="menu-toggle" aria-expanded="false" aria-controls="menu-overlay">
+        <span>Menu</span>
+        <span class="nav__menu-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Full-screen menu overlay (all sections accessible on mobile) -->
+  <div class="menu-overlay" id="menu-overlay" aria-hidden="true">
+    <div class="menu-overlay__inner">
+      <p class="eyebrow">(INDEX) ASHWINI A · PORTFOLIO</p>
+      <ul class="menu-overlay__list">
+        <li><a href="#home"><span>01</span> Home</a></li>
+        <li><a href="#projects"><span>02</span> Projects</a></li>
+        <li><a href="#about"><span>03</span> About me</a></li>
+        <li><a href="#skills"><span>04</span> Skills</a></li>
+        <li><a href="#education"><span>05</span> Education</a></li>
+        <li><a href="#experience"><span>06</span> Internship</a></li>
+        <li><a href="#certifications"><span>07</span> Certifications</a></li>
+        <li><a href="#resume"><span>08</span> Resume</a></li>
+        <li><a href="#contact"><span>09</span> Contact</a></li>
+      </ul>
+      <div class="menu-overlay__foot">
+        <a href="mailto:ashwini.a1521@gmail.com">ashwini.a1521@gmail.com</a>
+        <span>MCA STUDENT · ASPIRING SOFTWARE DEVELOPER</span>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- 1. Home / Hero -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero__meta reveal">
+          <p class="eyebrow">ASHWINI A · MCA STUDENT</p>
+          <a class="hero__status-pill" href="#contact">
+            <span class="hero__live-dot" aria-hidden="true"></span>
+            ASPIRING SOFTWARE DEVELOPER
+          </a>
+        </div>
+
+        <div class="hero__headline">
+          <h1 class="hero__title reveal" id="hero-title">CODE. BUILD.<br />CREATE.</h1>
+
+          <div class="hero__collage reveal">
+            <div class="hero__sticker">
+            </div>
+            <figure class="hero__portrait">
+              <img src="{{ url_for('static', filename='images/hero-portrait.jpeg') }}" alt="Woman in a grey fleece laughing against a turquoise wall" />
+            </figure>
+          </div>
+        </div>
+
+        <div class="hero__bottom reveal">
+          <p class="hero__copy">Hi, I’m Ashwini A, an MCA student and aspiring software developer. My projects bring together programming, problem-solving and practical ideas to create useful applications.</p>
+          <div class="hero__actions">
+            <a class="btn" href="#projects">View projects <span aria-hidden="true">↗</span></a>
+            <a class="btn btn--outline" href="#contact">Say hello <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="hero__feature reveal" id="hero-feature">
+          <span class="hero__feature-blue" aria-hidden="true"></span>
+          <img src="{{ url_for('static', filename='images/hero-studio.jpeg') }}" alt="Man studying a cobalt wall covered in yellow sticky notes" />
+          <span class="hero__folio" aria-hidden="true">(01) ASHWINI A · PORTFOLIO</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills marquee (blue + pink bands) -->
+    <div class="marquee" aria-label="Skills and projects">
+      <div class="marquee__track marquee__track--blue">
+        <div class="marquee__group">
+          <span>PYTHON</span><span class="marquee__star">✺</span>
+          <span>JAVA</span><span class="marquee__star">✺</span>
+          <span>C · C++</span><span class="marquee__star">✺</span>
+          <span>JAVASCRIPT</span><span class="marquee__star">✺</span>
+          <span>PHP</span><span class="marquee__star">✺</span>
+          <span>DJANGO</span><span class="marquee__star">✺</span>
+        </div>
+        <div class="marquee__group" aria-hidden="true">
+          <span>PYTHON</span><span class="marquee__star">✺</span>
+          <span>JAVA</span><span class="marquee__star">✺</span>
+          <span>C · C++</span><span class="marquee__star">✺</span>
+          <span>JAVASCRIPT</span><span class="marquee__star">✺</span>
+          <span>PHP</span><span class="marquee__star">✺</span>
+          <span>DJANGO</span><span class="marquee__star">✺</span>
+        </div>
+      </div>
+      <div class="marquee__track marquee__track--pink">
+        <div class="marquee__group">
+          <span>FastAPI</span><span class="marquee__star">✺</span>
+          <span>MySQL</span><span class="marquee__star">✺</span>
+          <span>Auto Code Review</span><span class="marquee__star">✺</span>
+          <span>Digital Auction System</span><span class="marquee__star">✺</span>
+        </div>
+        <div class="marquee__group" aria-hidden="true">
+          <span>FastAPI</span><span class="marquee__star">✺</span>
+          <span>MySQL</span><span class="marquee__star">✺</span>
+          <span>Auto Code Review</span><span class="marquee__star">✺</span>
+          <span>Digital Auction System</span><span class="marquee__star">✺</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. About Me (short version band + detailed background) -->
+    <section class="section section--yellow about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">(02) THE SHORT VERSION</p>
+        </div>
+
+        <div class="about__sticker reveal" aria-hidden="true">
+          <span>ASHWINI A</span>
+          <em>Learn. Build.</em>
+        </div>
+
+        <p class="about__statement reveal" id="about-title">I’m Ashwini A, an MCA student at Rajagiri College of Social Sciences and an aspiring software developer.</p>
+
+        <div class="stats-grid reveal">
+          <div class="stat">
+            <span class="stat__value">MCA</span>
+            <span class="stat__label">RAJAGIRI COLLEGE OF SOCIAL SCIENCES</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value">BCA</span>
+            <span class="stat__label">KMM COLLEGE OF ARTS AND SCIENCE</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value">2</span>
+            <span class="stat__label">PROJECTS BUILT</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value">NeST</span>
+            <span class="stat__label">SOFTWARE DEVELOPMENT INTERN</span>
+          </div>
+        </div>
+
+        <div class="about__background">
+          <div class="section__head reveal">
+            <p class="eyebrow">(01) MY BACKGROUND</p>
+            <p class="eyebrow">MCA STUDENT · ASPIRING SOFTWARE DEVELOPER</p>
+          </div>
+          <h2 class="display display--md reveal">HELLO, I’M ASHWINI A.</h2>
+          <div class="about__body reveal">
+            <div class="about__text">
+              <p>I’m pursuing an MCA at Rajagiri College of Social Sciences, with a BCA from KMM College of Arts and Science.</p>
+              <p>I’m a BCA graduate with an interest in software development, problem-solving and exploring new technologies. I have hands-on experience building full-stack web applications and code analysis tools using Python, PHP and MySQL.</p>
+              <p>I enjoy turning ideas into practical digital solutions, learning new skills and taking on challenges that help me grow as a developer.</p>
+              <p class="about__note"><em>I'm always curious to explore, create and improve.</em></p>
+            </div>
+            <figure class="about__photo">
+              <img src="{{ url_for('static', filename='images/about-team.jpg') }}" alt="Three colleagues laughing around laptops at a table" loading="lazy" />
+              <figcaption>Education in computer applications. Projects with practical ideas.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Education & 6. Internship Experience (reference pink journey section) -->
+    <section class="section section--pink journey" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">(04) EDUCATION &amp; INTERNSHIP</p>
+          <p class="eyebrow">ASHWINI A · PORTFOLIO</p>
+        </div>
+        <h2 id="education-title" class="display reveal">MY LEARNING JOURNEY.</h2>
+        <p class="section__desc reveal">Education in computer applications and a software development internship.</p>
+
+        <div class="journey-grid">
+          <figure class="quote-card reveal">
+            <span class="quote-card__mark" aria-hidden="true">“</span>
+            <blockquote>MCA at Rajagiri College of Social Sciences.</blockquote>
+            <figcaption>
+              <span>Ashwini A</span>
+              <span class="quote-card__meta"><strong>MCA</strong> <span class="dot">·</span> EDUCATION</span>
+            </figcaption>
+            <span class="quote-card__num">01</span>
+          </figure>
+
+          <figure class="quote-card reveal">
+            <span class="quote-card__mark" aria-hidden="true">“</span>
+            <blockquote>BCA at KMM College of Arts and Science.</blockquote>
+            <figcaption>
+              <span>Ashwini A</span>
+              <span class="quote-card__meta"><strong>BCA</strong> <span class="dot">·</span> EDUCATION</span>
+            </figcaption>
+            <span class="quote-card__num">02</span>
+          </figure>
+
+          <figure class="quote-card reveal" id="experience">
+            <span class="quote-card__mark" aria-hidden="true">“</span>
+            <blockquote>Software Development Intern at NeST Cyber Campus.</blockquote>
+            <figcaption>
+              <span>Ashwini A</span>
+              <span class="quote-card__meta"><strong>SOFTWARE DEVELOPMENT INTERN</strong> <span class="dot">·</span> NEST CYBER CAMPUS</span>
+            </figcaption>
+            <span class="quote-card__num">03</span>
+          </figure>
+
+          <figure class="quote-card reveal">
+            <span class="quote-card__mark" aria-hidden="true">“</span>
+            <blockquote>Auto Code Review and Digital Auction System.</blockquote>
+            <figcaption>
+              <span>Ashwini A</span>
+              <span class="quote-card__meta"><strong>ASPIRING SOFTWARE DEVELOPER</strong> <span class="dot">·</span> PROJECTS</span>
+            </figcaption>
+            <span class="quote-card__num">04</span>
+          </figure>
+        </div>
+
+        <div class="tech-marquee" aria-label="Technologies">
+          <p class="eyebrow">TECHNOLOGIES</p>
+          <div class="marquee__track marquee__track--pink marquee__track--inline">
+            <div class="marquee__group">
+              <span>PYTHON</span><span class="marquee__star">✺</span>
+              <span>JAVA</span><span class="marquee__star">✺</span>
+              <span>C</span><span class="marquee__star">✺</span>
+              <span>C++</span><span class="marquee__star">✺</span>
+              <span>JAVASCRIPT</span><span class="marquee__star">✺</span>
+              <span>PHP</span><span class="marquee__star">✺</span>
+              <span>DJANGO</span><span class="marquee__star">✺</span>
+              <span>FASTAPI</span><span class="marquee__star">✺</span>
+              <span>MYSQL</span><span class="marquee__star">✺</span>
+              <span>PYTHON</span><span class="marquee__star">✺</span>
+              <span>DJANGO</span><span class="marquee__star">✺</span>
+              <span>MYSQL</span><span class="marquee__star">✺</span>
+            </div>
+            <div class="marquee__group" aria-hidden="true">
+              <span>PYTHON</span><span class="marquee__star">✺</span>
+              <span>JAVA</span><span class="marquee__star">✺</span>
+              <span>C</span><span class="marquee__star">✺</span>
+              <span>C++</span><span class="marquee__star">✺</span>
+              <span>JAVASCRIPT</span><span class="marquee__star">✺</span>
+              <span>PHP</span><span class="marquee__star">✺</span>
+              <span>DJANGO</span><span class="marquee__star">✺</span>
+              <span>FASTAPI</span><span class="marquee__star">✺</span>
+              <span>MYSQL</span><span class="marquee__star">✺</span>
+              <span>PYTHON</span><span class="marquee__star">✺</span>
+              <span>DJANGO</span><span class="marquee__star">✺</span>
+              <span>MYSQL</span><span class="marquee__star">✺</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Technical Skills -->
+    <section class="section skills" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="skills__intro">
+          <div class="reveal">
+            <p class="eyebrow">(03) MY SKILLS</p>
+            <h2 id="skills-title" class="display">PROGRAMMING. WEB. DATABASES.</h2>
+            <p class="section__desc">Python, Java, C, C++, JavaScript, PHP, Django, FastAPI and MySQL.</p>
+            <a class="btn btn--small" href="#projects">My skills <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="skills-list">
+          <article class="skill-row reveal">
+            <span class="skill-row__num">01</span>
+            <h3>PROGRAMMING</h3>
+            <p>Python, Java, C and C++.</p>
+          </article>
+          <article class="skill-row reveal">
+            <span class="skill-row__num">02</span>
+            <h3>WEB TECHNOLOGIES</h3>
+            <p>HTML, CSS, JavaScript and PHP.</p>
+          </article>
+          <article class="skill-row reveal">
+            <span class="skill-row__num">03</span>
+            <h3>FRAMEWORKS &amp; APIS</h3>
+            <p>Django, FastAPI and REST APIs.</p>
+          </article>
+          <article class="skill-row reveal">
+            <span class="skill-row__num">04</span>
+            <h3>DATABASES</h3>
+            <p>MySQL and SQLite.</p>
+          </article>
+          <article class="skill-row reveal">
+            <span class="skill-row__num">05</span>
+            <h3>PROJECTS &amp; TOOLS</h3>
+            <p>Auto Code Review, Digital Auction System, GitHub, VS Code and Linux.</p>
+          </article>
+        </div>
+
+        <div class="chip-wall reveal" aria-label="Complete technical toolkit">
+          <span class="chip">Python</span>
+          <span class="chip">Java</span>
+          <span class="chip">C</span>
+          <span class="chip">C++</span>
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">PHP</span>
+          <span class="chip">Django</span>
+          <span class="chip">FastAPI</span>
+          <span class="chip">MySQL</span>
+          <span class="chip">SQLite</span>
+          <span class="chip">GitHub</span>
+          <span class="chip">VS Code</span>
+          <span class="chip">Linux</span>
+          <span class="chip">REST APIs</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Projects -->
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">(01) SELECTED PROJECTS</p>
+          <p class="eyebrow">ASHWINI A · PORTFOLIO</p>
+        </div>
+        <h2 id="projects-title" class="display reveal">PROJECTS I’VE BUILT</h2>
+        <p class="section__desc reveal">Here are a few projects I’ve worked on, bringing together programming, problem-solving and practical ideas to create useful applications.</p>
+        <a class="btn btn--small reveal" href="#projects" data-open-project="auto-code-review">All projects <span aria-hidden="true">↗</span></a>
+
+        <div class="project-grid">
+          <button class="project-card project-card--orange reveal" type="button" data-project="auto-code-review" aria-label="Open case study: Auto Code Review">
+            <span class="project-card__media">
+              <img src="{{ url_for('static', filename='images/project-code-review.png') }}" alt="Auto Code Review project preview" loading="lazy" />
+              <span class="project-card__tag"><i aria-hidden="true"></i> DIGITAL</span>
+              <span class="project-card__sticker">SEE THE CASE <span aria-hidden="true">↗</span></span>
+            </span>
+            <span class="project-card__meta">
+              <span class="project-card__title">Auto Code Review</span>
+              <span class="project-card__sub">Auto Code Review</span>
+            </span>
+          </button>
+
+          <button class="project-card project-card--blue reveal" type="button" data-project="digital-auction-system" aria-label="Open case study: Digital Auction System">
+            <span class="project-card__media">
+              <img src="{{ url_for('static', filename='images/project-auction.png') }}" alt="Gallery corridor lined with saturated red, yellow and blue walls" loading="lazy" />
+              <span class="project-card__tag"><i aria-hidden="true"></i> DIGITAL</span>
+              <span class="project-card__sticker">SEE THE CASE <span aria-hidden="true">↗</span></span>
+            </span>
+            <span class="project-card__meta">
+              <span class="project-card__title">Digital Auction System</span>
+              <span class="project-card__sub">Digital Auction System (Digibid)</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Certifications -->
+    <section class="section section--cream-alt" id="certifications" aria-labelledby="certifications-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">(07) CERTIFICATIONS</p>
+          <p class="eyebrow">CONTINUOUS LEARNING</p>
+        </div>
+        <h2 id="certifications-title" class="display reveal">ALWAYS LEARNING.</h2>
+        <p class="section__desc reveal">Certifications and job simulations completed alongside my degree.</p>
+
+        <div class="cert-grid">
+          <article class="cert-card cert-card--blue reveal">
+            <span class="eyebrow">01 / JOB SIMULATION</span>
+            <h3>Deloitte Australia Technology Job Simulation</h3>
+            <p class="cert-card__issuer">Forage</p>
+            <span class="cert-card__icon" aria-hidden="true">✺</span>
+          </article>
+          <article class="cert-card cert-card--yellow reveal">
+            <span class="eyebrow">02 / FOUNDATIONS</span>
+            <h3>IBM AI Fundamentals</h3>
+            <p class="cert-card__issuer">IBM SkillsBuild</p>
+            <span class="cert-card__icon" aria-hidden="true">✺</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Resume Download -->
+    <section class="section section--resume" id="resume" aria-labelledby="resume-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">(08) RESUME</p>
+          <p class="eyebrow">ASHWINI A · PORTFOLIO</p>
+        </div>
+        <div class="resume-panel reveal">
+          <div>
+            <h2 id="resume-title" class="display display--md">DOWNLOAD MY RESUME.</h2>
+            <p class="resume-panel__copy">A quick overview of my education, projects, internship, skills and certifications.</p>
+          </div>
+          <a class="btn btn--dark" href="{{ url_for('download_resume') }}" download>
+            DOWNLOAD RESUME <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Contact -->
+    <section class="section section--blue contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">(05) ASHWINI A</p>
+          <p class="eyebrow">MCA STUDENT · ASPIRING SOFTWARE DEVELOPER</p>
+        </div>
+        <h2 id="contact-title" class="display display--connect reveal">LET’S CONNECT</h2>
+        <div class="contact__hero-row reveal">
+          <p class="section__desc section__desc--light">MCA student and aspiring software developer. Explore my projects, education and skills.</p>
+          <div class="contact__hero-cta">
+            <span>Ashwini A</span>
+            <a class="btn" href="#projects">View projects <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="contact-panel reveal">
+          <p class="contact-panel__lead">Have a project idea, opportunity or just want to get in touch? I'd love to hear from you.</p>
+          <div class="contact-links">
+            <div class="contact-item">
+              <span class="eyebrow">EMAIL</span>
+              <a href="mailto:ashwini.a1521@gmail.com">ashwini.a1521@gmail.com</a>
+              <button class="copy-btn" type="button" data-copy="ashwini.a1521@gmail.com">Copy email</button>
+            </div>
+            <div class="contact-item">
+              <span class="eyebrow">LINKEDIN</span>
+              <a href="https://www.linkedin.com/in/ashwini-a-tech" target="_blank" rel="noopener noreferrer">linkedin.com/in/ashwini-a-tech <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="contact-item">
+              <span class="eyebrow">GITHUB</span>
+              <a href="https://github.com/ashwiniii21" target="_blank" rel="noopener noreferrer">github.com/ashwiniii21 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <a class="btn" href="{{ url_for('download_resume') }}" download>DOWNLOAD RESUME <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <h2 class="display display--md">THANKS FOR EXPLORING MY PORTFOLIO.</h2>
+        <a class="btn" href="#projects">View projects <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="footer__grid">
+        <div>
+          <p class="eyebrow">EDUCATION</p>
+          <p>MCA · Rajagiri College of Social Sciences</p>
+          <p>BCA · KMM College of Arts and Science</p>
+        </div>
+        <div>
+          <p class="eyebrow">EXPERIENCE</p>
+          <p>NeST Cyber Campus</p>
+        </div>
+        <div>
+          <p class="eyebrow">EXPLORE</p>
+          <p><a href="#home">Home</a></p>
+          <p><a href="#projects">Projects</a></p>
+          <p><a href="#about">About</a></p>
+          <p><a href="#skills">Skills</a></p>
+          <p><a href="#contact">Contact</a></p>
+          <p><a href="#education">Education</a></p>
+          <p><a href="#experience">Internship</a></p>
+          <p><a href="#certifications">Certifications</a></p>
+          <p><a href="#resume">Resume</a></p>
+        </div>
+        <div>
+          <p class="eyebrow">TECHNOLOGIES</p>
+          <p>Python</p>
+          <p>Django</p>
+          <p>FastAPI</p>
+          <p>MySQL</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2027 ASHWINI A. PORTFOLIO.</span>
+        <span>MCA STUDENT · ASPIRING SOFTWARE DEVELOPER</span>
+        <a href="#top">BACK TO TOP ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive project case-study modal -->
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__sheet">
+      <div class="modal__header">
+        <span class="eyebrow" id="modal-kicker">PROJECT SHOWCASE</span>
+        <button class="modal__close" type="button" data-close-modal aria-label="Close case study">✕</button>
+      </div>
+      <div class="modal__content" id="modal-content"></div>
+      <div class="modal__footer">
+        <button class="btn btn--small" type="button" id="modal-next">NEXT PROJECT →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Screenshot lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged screenshot" aria-hidden="true">
+    <button class="lightbox__close" type="button" data-close-lightbox aria-label="Close image">✕</button>
+    <img id="lightbox-img" alt="" />
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script id="project-data" type="application/json">
+  {
+    "auto-code-review": {
+      "title": "Auto Code Review",
+      "kicker": "PROJECT SHOWCASE · DIGITAL",
+      "summary": "Auto Code Review is a web-based platform that analyses Python code and helps developers improve code quality. Users can paste or upload their code to receive quality scores, Flake8 and Pylint reports, improvement suggestions and downloadable PDF reports. The platform also includes a dashboard to track code quality over time.",
+      "tech": ["Python", "Django", "Flake8", "Pylint", "SQLite"],
+      "galleryTitle": "INSIDE THE APPLICATION",
+      "images": [
+        { "src": "{{ url_for('static', filename='images/acr-dashboard.png') }}", "alt": "Auto Code Review dashboard showing quality score trends and recent submissions", "caption": "Dashboard — quality score trends and recent submissions" },
+        { "src": "{{ url_for('static', filename='images/acr-signin.png') }}", "alt": "Auto Code Review sign in screen", "caption": "Sign in" },
+        { "src": "{{ url_for('static', filename='images/acr-analysis.png') }}", "alt": "Auto Code Review new code analysis screen", "caption": "New code analysis" },
+        { "src": "{{ url_for('static', filename='images/acr-report.png') }}", "alt": "Auto Code Review analysis report screen", "caption": "Analysis report" }
+      ]
+    },
+    "digital-auction-system": {
+      "title": "Digital Auction System (Digibid)",
+      "kicker": "PROJECT SHOWCASE · DIGITAL",
+      "summary": "A full-stack auction website with user registration, login, item listings, bidding, user profiles and bid history.",
+      "details": [
+        { "label": "(01) OVERVIEW", "text": "A full stack web based auction platform designed to allow users to register, log in, list items for auction, place bids and track their bidding activity through their profiles." },
+        { "label": "(02) TECHNOLOGIES", "text": "The idea was to create a simple online auction experience where users can participate in bidding, explore available items and manage their auction activities in one place." }
+      ],
+      "features": "User registration · Login · Item listings · Bidding · User profiles · Bid history",
+      "tech": ["PHP", "MySQL", "HTML", "CSS"],
+      "galleryTitle": "SCREENSHOTS",
+      "images": [
+        { "src": "{{ url_for('static', filename='images/digibid-1.png') }}", "alt": "Digital Auction System screen 1", "caption": "Digital Auction System" },
+        { "src": "{{ url_for('static', filename='images/digibid-2.png') }}", "alt": "Digital Auction System screen 2", "caption": "Digital Auction System" },
+        { "src": "{{ url_for('static', filename='images/digibid-3.png') }}", "alt": "Digital Auction System screen 3", "caption": "Digital Auction System" }
+      ]
+    }
+  }
+  </script>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}" defer></script>
+</body>
+</html>
